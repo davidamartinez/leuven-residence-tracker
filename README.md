@@ -1,2 +1,17 @@
-# leuven-residence-tracker
-Academic prototype for transparent residence registration in Leuven
+# Where is my file?
+
+Academic, non-official prototype illustrating a proposed residence-registration tracker for international type D visa students in Leuven.
+
+## Run
+Open index.html directly in a modern browser, or serve the directory with any static HTTP server. No external dependencies, accounts, server, credentials or data services.
+
+## Demonstrate
+- Start in applicant view for a synthetic case awaiting the next confirmed milestone.
+- Switch to staff view, choose a case, and confirm the next milestone. The applicant view reflects the change and shows a simulated email notification.
+- Report an incorrect status as an applicant; review it in staff view.
+- Explore the proposed system design and switch between English and Dutch.
+- Reset at any time. State is in memory and resets on refresh.
+
+This prototype contains synthetic case references only. It has no authentication, actual email delivery, legal decisions, records or municipal integration. Simulated dates do not predict processing times.
+
+See [architecture](ARCHITECTURE.md) for the proposed production boundary.
