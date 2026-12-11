@@ -25,4 +25,7 @@ flowchart LR
 A static HTML/CSS/JavaScript simulation with in-memory synthetic records. Student/staff view switching is illustrative, not access control. Transition validation is simulated, notifications are displayed locally only, and nothing is transmitted or persisted.
 
 ## Workflow assumptions
-The seven displayed milestones are illustrative verified events based on the published registration sequence. They are not a validated internal state model. Confirm labels, exceptions, owners, and timing with municipal staff before deployment.
+The seven displayed milestones are illustrative verified events based on the published registration sequence. Missing-document and address-check follow-up exceptions are also illustrative. A separate resolution event clears the exception without advancing the milestone. They are not a validated internal state model. Confirm labels, exceptions, owners, and timing with municipal staff before deployment.
+
+## Impact boundaries
+The before/after workflow represents a routine enquiry that might be avoided, not an observed outcome. The new manual status-recording task remains explicit. Evaluate net staff workload and repeat visits against a same-intake comparison group; the 50-hour example is gross time under stated assumptions, not a forecast or estimated return on investment.

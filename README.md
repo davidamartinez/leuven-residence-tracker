@@ -9,7 +9,10 @@ Open index.html directly in a modern browser, or serve the directory with any st
 - Start in applicant view for a synthetic case awaiting the next confirmed milestone.
 - Switch to staff view, choose a case, and confirm the next milestone. The applicant view reflects the change and shows a simulated email notification.
 - Report an incorrect status as an applicant; review it in staff view.
-- Explore the proposed system design and switch between English and Dutch.
+- Explore two exception cases: missing document and address-check follow-up. Staff must record the issue as reviewed before confirming the next milestone.
+- Compare the existing routine-enquiry workflow with the proposed transparency layer.
+- Review the anticipated public value, pilot targets and illustrative staff-time scenario under About.
+- Switch between English and Dutch.
 - Reset at any time. State is in memory and resets on refresh.
 
 This prototype contains synthetic case references only. It has no authentication, actual email delivery, legal decisions, records or municipal integration. Simulated dates do not predict processing times.
