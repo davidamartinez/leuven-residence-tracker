@@ -10,7 +10,9 @@ Open index.html directly in a modern browser, or serve the directory with any st
 - Switch to staff view, choose a case, and confirm the next milestone. The applicant view reflects the change and shows a simulated email notification.
 - Report an incorrect status as an applicant; review it in staff view.
 - Explore two exception cases: missing document and address-check follow-up. Staff must record the issue as reviewed before confirming the next milestone.
-- Compare the existing routine-enquiry workflow with the proposed transparency layer.
+- Inspect all seven milestones by clicking through the horizontal process diagram; changing the selected demo case updates the actual statuses and exceptions. Inspecting a milestone never changes case data.
+- Compare the existing routine-enquiry workflow with the proposed transparency layer in two horizontal lanes.
+- See the disabled future document-upload area (no files can be selected, accepted or stored).
 - Review the anticipated public value, pilot targets and illustrative staff-time scenario under About.
 - Switch between English and Dutch.
 - Reset at any time. State is in memory and resets on refresh.

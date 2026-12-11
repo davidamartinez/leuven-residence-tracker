@@ -29,3 +29,6 @@ The seven displayed milestones are illustrative verified events based on the pub
 
 ## Impact boundaries
 The before/after workflow represents a routine enquiry that might be avoided, not an observed outcome. The new manual status-recording task remains explicit. Evaluate net staff workload and repeat visits against a same-intake comparison group; the 50-hour example is gross time under stated assumptions, not a forecast or estimated return on investment.
+
+## Published process mapping
+The process diagram maps the illustrative tracker milestones to the [City of Leuven's published Type D student registration route](https://leuven.be/en/student-visa-leuven) and [KU Leuven's collection guidance](https://www.kuleuven.be/english/life-at-ku-leuven/immigration-residence/registration-at-town-or-city-hall/city-office-leuven-registrationperiod). The clickable milestone inspector is read-only and separate from the staff-confirmation simulation. The document submission placeholder is deliberately disabled; document ingestion is outside this pilot.
