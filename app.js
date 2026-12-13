@@ -77,7 +77,7 @@ Object.assign(strings,{
  processTitle:['Published registration route','Gepubliceerd registratietraject'],
  processIntro:['For students with a Type D visa at KU Leuven, UCLL or LUCA in Leuven. The seven tracker milestones are an illustrative mapping of the published steps, not the city’s internal system.','Voor studenten met een visum type D aan KU Leuven, UCLL of LUCA in Leuven. De zeven trackerstappen zijn een illustratieve weergave van de gepubliceerde stappen, niet het interne stadssysteem.'],
  processHint:['Select a milestone to inspect its meaning. Scroll horizontally on smaller screens.','Selecteer een stap voor meer informatie. Scroll horizontaal op kleinere schermen.'],
- phase1:['1 · Submit documents','1 · Documenten indienen'],phase2:['2 · Collect Annex 15','2 · Bijlage 15 ophalen'],phase3:['3 · Address check and invitation','3 · Adrescontrole en uitnodiging'],phase4:['4 · Apply for card','4 · Kaart aanvragen'],phase5:['5 · Collect residence permit','5 · Verblijfskaart ophalen'],
+ phase1:['1 · Submit documents','1 · Documenten indienen'],phase2:['2 · Collect Annex 15','2 · Bijlage 15 ophalen'],phase3:['3 · Address check and invitation','3 · Adrescontrole en uitnodiging'],phase4:['4 · Apply for card','4 · Kaart aanvragen'],phase5:['5 · Collect residence card','5 · Verblijfskaart ophalen'],
  stateDone:['Confirmed','Bevestigd'],stateCurrent:['Latest confirmed','Laatst bevestigd'],stateFuture:['Not yet confirmed','Nog niet bevestigd'],stateBlocked:['Follow-up needed','Opvolging vereist'],
  inspectTitle:['MILESTONE INSPECTOR','STAPINSPECTEUR'],inspectActual:['Actual case state','Werkelijke dossierstatus'],
  inspectSource:['Responsible actor','Verantwoordelijke partij'],inspectNext:['Illustrative applicant guidance','Illustratieve informatie voor aanvrager'],
@@ -97,8 +97,8 @@ const publishedDetail=[
  ['Local police verify the student’s residential address. The city receives the report; the tracker would display only a confirmed result.','De lokale politie controleert het woonadres van de student. De stad ontvangt het verslag; de tracker toont alleen een bevestigd resultaat.'],
  ['After the required checks, the city sends an invitation to arrange the residence card application appointment.','Na de vereiste controles stuurt de stad een uitnodiging om een afspraak te maken voor de aanvraag van de verblijfskaart.'],
  ['The student attends the card application appointment at the city office. The required identity documents and fee are handled through the existing procedure.','De student woont de afspraak voor de kaartaanvraag bij op het stadskantoor. De vereiste identiteitsdocumenten en kosten worden via de bestaande procedure afgehandeld.'],
- ['Activation codes arrive by post. The student can arrange collection of the residence permit when instructed.','Activeringscodes komen per post aan. De student kan na de instructies de verblijfskaart ophalen.'],
- ['The student collects the residence permit at the city office. This completes the illustrated registration route.','De student haalt de verblijfskaart op bij het stadskantoor. Dit voltooit het geïllustreerde registratietraject.']
+ ['The PIN code arrives by post. The student can arrange collection of the residence card when instructed.','De pincode komt per post aan. De student kan na de instructies de verblijfskaart ophalen.'],
+ ['The student collects the residence card at the city office. This completes the illustrated registration route.','De student haalt de verblijfskaart op bij het stadskantoor. Dit voltooit het geïllustreerde registratietraject.']
 ];
 let language='en',view='student',cases=cloneSeed(),active=0,inspected=2;
 function cloneSeed(){return JSON.parse(JSON.stringify(seed))}
